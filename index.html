@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anushka Tingare | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<nav id="navbar">
+  <a href="#home" class="nav-logo">AA.</a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-line"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Portfolio 2026</div>
+    <h1 class="hero-name">Anushka<br><span>Tingare</span></h1>
+    <p class="hero-full-name">ANUSHKA AUDUMBAR TINGARE</p>
+    <div class="hero-roles">
+      <span class="role-badge">Web Developer</span>
+      <span class="role-badge">Engineer</span>
+      <span class="role-badge">Designer</span>
+    </div>
+    <p class="hero-tagline">A passionate student and aspiring web developer who loves creating <strong>beautiful websites</strong> and exploring new technologies with creativity and precision.</p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">View Projects</a>
+      <a href="#contact" class="btn-outline">Get In Touch</a>
+    </div>
+  </div>
+  <div class="hero-image-wrap">
+    <div class="hero-image-frame">
+      <img src="profile.webp" alt="Anushka Tingare" class="hero-img" />
+      <div class="hero-img-badge">
+        <div class="label">Currently</div>
+        <div class="value">Open to Work</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-label reveal">About Me</div>
+  <h2 class="section-title reveal">Who I <em>Am</em></h2>
+  <div class="about-grid">
+    <div class="about-text reveal-left">
+      <p>Hello! My name is <strong>Anushka Tingare</strong>. I am a passionate student and aspiring web developer. I enjoy creating websites and learning new technologies every day.</p>
+      <p>I am hardworking, creative, and always ready to improve my skills. My goal is to build impactful digital experiences that are both beautiful and functional.</p>
+      <p>Currently pursuing my First Year Diploma at Fabtech Technical College, Sangola — where I am developing strong foundations in engineering and web technology.</p>
+      <div class="about-stats">
+        <div class="stat-box"><div class="stat-number">1+</div><div class="stat-label">Year of Learning</div></div>
+        <div class="stat-box"><div class="stat-number">3+</div><div class="stat-label">Projects Built</div></div>
+        <div class="stat-box"><div class="stat-number">4+</div><div class="stat-label">Certifications</div></div>
+        <div class="stat-box"><div class="stat-number">&#x221E;</div><div class="stat-label">Curiosity</div></div>
+      </div>
+    </div>
+    <div class="about-visual reveal-right">
+      <div class="about-card">
+        <p class="about-quote">I don't just develop websites &mdash; I create digital experiences,stroke by stroke.</p>
+        <p class="quote-attr">&mdash; Anushka Tingare</p>
+        <hr class="card-divider">
+        <div class="trait-chips">
+          <span class="trait">&#127800; Creative</span>
+          <span class="trait">&#128161; Curious</span>
+          <span class="trait">&#128640; Driven</span>
+          <span class="trait">&#127912; Designer</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="section-label reveal">Academic Background</div>
+  <h2 class="section-title reveal">My <em>Education</em></h2>
+  <div class="edu-card reveal">
+    <div class="edu-icon">&#127891;</div>
+    <div>
+      <div class="edu-degree">First Year Diploma</div>
+      <div class="edu-inst">Fabtech Technical College, Sangola</div>
+      <div class="edu-year">2025 &ndash; 2026</div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-label reveal">What I Know</div>
+  <h2 class="section-title reveal">My <em>Skills</em></h2>
+  <div class="skills-grid">
+    <div class="skill-card reveal">
+      <div class="skill-icon">&#127760;</div>
+      <div class="skill-name">HTML</div>
+      <div class="skill-desc">Semantic, accessible markup. Building solid structural foundations for every web page.</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+    </div>
+    <div class="skill-card reveal" style="transition-delay:0.1s">
+      <div class="skill-icon">&#127912;</div>
+      <div class="skill-name">CSS</div>
+      <div class="skill-desc">Responsive layouts, animations, Flexbox &amp; Grid. Turning designs into pixel-perfect reality.</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+    </div>
+    <div class="skill-card reveal" style="transition-delay:0.2s">
+      <div class="skill-icon">&#9889;</div>
+      <div class="skill-name">JavaScript</div>
+      <div class="skill-desc">Interactive UI, DOM manipulation, event-driven logic. Bringing web pages to life.</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="72"></div></div>
+    </div>
+    <div class="skill-card reveal" style="transition-delay:0.3s">
+      <div class="skill-icon">&#128172;</div>
+      <div class="skill-name">Communication</div>
+      <div class="skill-desc">Clear, effective communication. Collaborating with teams and presenting ideas confidently.</div>
+      <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-label reveal">What I&apos;ve Built</div>
+  <h2 class="section-title reveal">My <em>Projects</em></h2>
+  <div class="projects-grid">
+    <div class="project-card reveal">
+      <div class="project-thumb">&#127800;</div>
+      <div class="project-body">
+        <div class="project-tag">Web Development</div>
+        <div class="project-title">Portfolio Website</div>
+        <div class="project-desc">A fully responsive personal portfolio website showcasing skills, education, achievements, and projects. Built with clean HTML, CSS, and JavaScript.</div>
+        <div class="project-tech">
+          <span class="tech-chip">HTML</span><span class="tech-chip">CSS</span><span class="tech-chip">JavaScript</span>
+        </div>
+      </div>
+    </div>
+    <div class="project-card reveal" style="transition-delay:0.15s">
+      <div class="project-thumb">&#128736;</div>
+      <div class="project-body">
+        <div class="project-tag">Web Development</div>
+        <div class="project-title">Welding Workshop Website Design</div>
+        <div class="project-desc">Designed and developed a responsive business website for Gurudatta Welding Works using HTML, CSS, and JavaScript, focusing on modern UI design, smooth user experience, and clear service presentation.</div>
+        <div class="project-tech">
+          <span class="tech-chip">HTML</span><span class="tech-chip">CSS</span><span class="tech-chip">JavaScript</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="achievements">
+  <div class="section-label reveal">Milestones</div>
+  <h2 class="section-title reveal">My <em>Achievements</em></h2>
+  <div class="ach-grid">
+    <div class="ach-card reveal"><div class="ach-icon">&#127942;</div><div class="ach-name">Certified Dark Logic C</div><div class="ach-desc">Completed certification in Dark Logic C programming fundamentals.</div></div>
+    <div class="ach-card reveal" style="transition-delay:0.1s"><div class="ach-icon">&#128187;</div><div class="ach-name">MS-CIT</div><div class="ach-desc">Maharashtra State Certificate in Information Technology &mdash; government recognized IT certification.</div></div>
+    <div class="ach-card reveal" style="transition-delay:0.2s"><div class="ach-icon">&#127912;</div><div class="ach-name">Figma Fusion</div><div class="ach-desc">Completed Figma Fusion design workshop &mdash; mastered UI/UX prototyping and design systems.</div></div>
+    <div class="ach-card reveal" style="transition-delay:0.3s"><div class="ach-icon">&#127760;</div><div class="ach-name">Personal Portfolio</div><div class="ach-desc">Created and deployed a personal portfolio website &mdash; live on Vercel.</div></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="section-label reveal" style="justify-content:center">Get In Touch</div>
+    <h2 class="section-title reveal" style="text-align:center">Let&apos;s <em>Connect</em></h2>
+    <p class="contact-desc reveal">Have a project in mind or just want to say hello? I&apos;d love to hear from you. Feel free to reach out anytime!</p>
+    <div class="contact-items reveal">
+      <a href="mailto:anushkatingare9@gmail.com" class="contact-item"><span class="contact-item-icon">&#9993;&#65039;</span><span class="contact-item-text">anushkatingare9@gmail.com</span></a>
+      <a href="tel:9270739366" class="contact-item"><span class="contact-item-icon">&#128222;</span><span class="contact-item-text">+91 9270739366</span></a>
+    </div>
+    <a href="mailto:anushkatingare9@gmail.com" class="btn-primary reveal">Send a Message</a>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2026 <span>Anushka Tingare</span> | All Rights Reserved</p>
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
